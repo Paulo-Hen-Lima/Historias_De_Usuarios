@@ -1,0 +1,40 @@
+1. Professores
+Como professor, quero registrar as notas dos alunos para que fiquem disponíveis para consulta futura.
+Como professor, quero marcar a presença dos alunos em cada aula para controlar a frequência.
+Como professor, quero adicionar comentários junto às notas para fornecer feedback aos alunos.
+Como professor, quero visualizar o histórico de notas lançadas para acompanhar o desempenho da turma.
+Como professor, quero editar ou corrigir notas lançadas para garantir a precisão das avaliações.
+
+
+2. Alunos
+Como aluno, quero consultar minhas notas parciais para acompanhar meu desempenho.
+Como aluno, quero visualizar minha frequência para controlar minhas faltas.
+Como aluno, quero acessar meu histórico escolar para acompanhar minha evolução acadêmica.
+Como aluno, quero solicitar documentos acadêmicos (declarações, históricos, atestados) diretamente pelo sistema.
+Como aluno, quero solicitar ajustes de matrícula (incluir ou excluir disciplinas) quando necessário.
+Como aluno, quero receber notificações sobre prazos de provas, trabalhos e eventos.
+Como aluno, quero visualizar o calendário acadêmico para me organizar.
+Como aluno, quero receber comunicados importantes de professores e da instituição.
+
+
+3. Coordenadores e Secretaria
+Como coordenador, quero aprovar ou reprovar pedidos de ajuste de matrícula para manter o controle das turmas.
+Como coordenador, quero cadastrar e atualizar o calendário acadêmico para definir as datas importantes.
+Como coordenador, quero acompanhar indicadores de desempenho, evasão e médias gerais para tomar decisões estratégicas.
+Como coordenador, quero validar e aprovar planos de ensino enviados pelos professores.
+Como coordenador, quero gerar relatórios personalizados de cada turma para analisar seu desempenho.
+
+
+
+4. Direção/Administradores
+Como administrador, quero gerenciar os perfis de acesso para garantir que cada usuário tenha as permissões adequadas.
+Como administrador, quero aprovar a abertura de novas turmas para atender à demanda dos alunos.
+Como administrador, quero autorizar recursos extras, como uso de salas e realização de eventos.
+Como administrador, quero aprovar a abertura de novos cursos ou disciplinas.
+Como administrador, quero acessar relatórios consolidados sobre desempenho, evasão e ocupação das turmas.
+
+5. Todos os Usuários (Funcionalidades Gerais)
+Como usuário, quero enviar e receber mensagens internas para me comunicar com outros membros da instituição.
+Como usuário, quero receber notificações automáticas sobre prazos, alterações e eventos.
+Como usuário, quero que meus dados fiquem salvos com backup automático para evitar perdas.
+
